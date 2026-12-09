@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yanagiyakon.github.io/sitemap.xml
